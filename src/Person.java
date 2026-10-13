@@ -1,0 +1,54 @@
+public class Person {
+    //Instance variables
+    private String name;
+    private int age;
+    private String ssn;
+    private boolean alive;
+
+    //Constructors
+    public Person(String name, int age,  String ssn, boolean alive) {
+
+
+        this.age = age;
+        this.name = name;
+        this.ssn = ssn;
+        this.alive = alive;
+
+    }
+    //no arg constructor
+    Person(){}
+
+    //Set
+    public void setAge(int a){
+        this.age = a;
+    }
+    public void setName(String n){
+        this.name =n;
+    }
+    public void setSsn( String s){
+        this.ssn =s;
+    }
+    public void setAlive( boolean alive1){
+        this.alive = alive1;
+    }
+
+    //Get
+    public int getAge(){return this.age;}
+    public String getName(){
+        return this.name;
+    }
+    public String getSssn(){
+        return this.ssn;
+    }
+    public boolean getAlive(){
+        return this.alive;
+    }
+
+
+    //to string method
+    public String toString(){
+        String str = "";
+        str +=  "Name:" + this.name + ", Age:" + this.age + ", SSN:" + this.ssn + ", Alive:" + this.alive;
+        return str;
+    }
+}
