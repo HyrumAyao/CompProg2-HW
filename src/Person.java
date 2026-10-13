@@ -15,6 +15,17 @@ public class Person {
         this.alive = alive;
 
     }
+    //copy constuctor
+    public Person(Person p){
+        if(p==null|| p.name.equals("")|| p.age<0||p.ssn.equal("")|| p.alive == null){
+            System.out.println("invalid person object! PLease check again");
+            System.exit(0);
+        }
+        this.name = p.name;
+        this.age = p.age;
+        this.ssn = p.ssn;
+        this.alive =  p.alive;
+    }
     //no arg constructor
     Person(){}
 
