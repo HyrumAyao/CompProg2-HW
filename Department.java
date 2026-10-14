@@ -8,6 +8,7 @@ public class Department{
     // note must maintain privacy for arrays
     private Professor[] faculty;  //inherits from Professor class
     private Course[] courses;  //inherits from Professor class
+    // does department need a department name?
 
     /**
     * Class Invariance: 
@@ -113,7 +114,7 @@ public class Department{
         String output = "";
 
         output += 
-          "Department of :" + this.getChair() + " || " 
+        "Department Chair:" + this.getChair().toString() 
         + "Faculty: \n";
         for (int i = 0; i < this.faculty.length; i++) {
             output += this.faculty[i].toString()
