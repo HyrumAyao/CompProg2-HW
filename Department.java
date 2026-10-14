@@ -57,6 +57,7 @@ public class Department{
         if (dept.Professor_List_PLACEHOLDER != null) {
             this.Professor_List_PLACEHOLDER = new Professor[dept.Professor_List_PLACEHOLDER.length];
             for (int i = 0; i < dept.Professor_List_PLACEHOLDER.length; i++) {
+                // null check in case specific list[i] element is null
                 if (dept.Professor_List_PLACEHOLDER[i] != null) {
                     this.Professor_List_PLACEHOLDER[i] = new Professor(dept.Professor_List_PLACEHOLDER[i]);
                 }
