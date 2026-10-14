@@ -12,6 +12,7 @@ public class Professor extends Teacher{
     }
     //no arg Constructor
 
+    // NOTE: NEED COPY CONSTRUCTOR HERE, NO-ARG NOT NECESSARY
     Professor(){}
 
     //Set
