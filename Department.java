@@ -1,5 +1,5 @@
 // CSCI185
-// INSERT NAMES HERE
+// INSERT NAMES HERE DJSFSIJDFGJDS##($($((#((#))))))
 // Homework Assignment #2: Composition & Inheritance
 
 public class Department{
@@ -51,7 +51,11 @@ public class Department{
             System.exit(0);
         }
 
-        this.chair = dept.chair;
+        // empty chair string check
+        // note to self, triple if checks is low readability
+        if (!chair.equals("")){
+            this.chair = dept.chair;
+        }
         
         // if list not null, create deep copy of dept's list
         if (dept.Professor_List_PLACEHOLDER != null) {
