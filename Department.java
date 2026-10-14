@@ -6,37 +6,38 @@ public class Department{
 
     private Professor chair;
     // note must maintain privacy for arrays
-    private Professor_List_PLACEHOLDER[] faculty;  //inherits from Professor class
-    private Courses_List_PLACEHOLDER[] courses;  //inherits from Professor class
+    private Professor[] faculty;  //inherits from Professor class
+    private Course[] courses;  //inherits from Professor class
 
     /**
     * Class Invariance: 
     * FOLLOWING VAR CASES PROHIBITED:
     * empty chair, null Professor_List_PLACEHOLDER, null Courses_List_PLACEHOLDER
     * @param chair non-null, non-empty string
-    * @param Professor_List_PLACEHOLDER non-null array
-    * @param Courses_List_PLACEHOLDER non-null array
+    * @param faculty non-null array
+    * @param courses non-null array
     */
 
     //full load const
-    public Department(Professor chair, Professor_List_PLACEHOLDER[] listStudents, Courses_List_PLACEHOLDER[] courses){
+    // note to self, inconsistent naming between plural and __list naming
+    public Department(Professor chair, Professor[] faculty, Course[] courses){
         // NOTE DO ARRAY NULL CHECK OR CRASH
-        if (Professor_List_PLACEHOLDER == null || Courses_List_PLACEHOLDER == null) {
+        if (faculty == null || courses == null) {
             System.out.println("Null Professor/Courses list");
             System.exit(0);
         }
         this.chair = chair;
 
-        this.faculty = new Professor[Professor_List_PLACEHOLDER.length];
-            for (int i = 0; i < Professor_List_PLACEHOLDER.length; i++) {
+        this.faculty = new Professor[faculty.length];
+            for (int i = 0; i < faculty.length; i++) {
                 // NULL CHECK FOR ARRAY CASE CRASH (should have already checked so no message)
                 if (faculty[i] != null) {
                     this.faculty[i] = new Professor(faculty[i]);
                 }
             }
 
-        this.courses = new Course[Courses_List_PLACEHOLDER.length];
-            for (int i = 0; i < Courses_List_PLACEHOLDER.length; i++) {
+        this.courses = new Course[courses.length];
+            for (int i = 0; i < courses.length; i++) {
                 if (courses[i] != null) {
                     this.courses[i] = new Course(courses[i]);
                 }
@@ -58,29 +59,29 @@ public class Department{
         }
         
         // if list not null, create deep copy of dept's list
-        if (dept.Professor_List_PLACEHOLDER != null) {
-            this.Professor_List_PLACEHOLDER = new Professor[dept.Professor_List_PLACEHOLDER.length];
-            for (int i = 0; i < dept.Professor_List_PLACEHOLDER.length; i++) {
+        if (dept.faculty != null) {
+            this.faculty = new Professor[dept.faculty.length];
+            for (int i = 0; i < dept.faculty.length; i++) {
                 // null check in case specific list[i] element is null
-                if (dept.Professor_List_PLACEHOLDER[i] != null) {
-                    this.Professor_List_PLACEHOLDER[i] = new Professor(dept.Professor_List_PLACEHOLDER[i]);
+                if (dept.faculty[i] != null) {
+                    this.faculty[i] = new Professor(dept.faculty[i]);
                 }
             }
         } else {
             // if null, then create empty Professor list
-            this.Professor_List_PLACEHOLDER = new Teacher[0];
-            System.out.println("Empty professor list created...");
+            this.faculty = new Professor[0];
+            System.out.println("Empty faculty list created...");
         }
 
-        if (dept.Courses_List_PLACEHOLDER != null) {
-            this.Courses_List_PLACEHOLDER = new Course[dept.Courses_List_PLACEHOLDER.length];
-            for (int i = 0; i < dept.Courses_List_PLACEHOLDER.length; i++) {
-                if (dept.Courses_List_PLACEHOLDER[i] != null) {
-                    this.Courses_List_PLACEHOLDER[i] = new Course(dept.Courses_List_PLACEHOLDER[i]);
+        if (dept.courses != null) {
+            this.courses = new Course[dept.courses.length];
+            for (int i = 0; i < dept.courses.length; i++) {
+                if (dept.courses[i] != null) {
+                    this.courses[i] = new Course(dept.courses[i]);
                 }
             }
         } else {
-            this.Courses_List_PLACEHOLDER = new Course[0];
+            this.courses = new Course[0];
             System.out.println("Empty course list created...");
         }
     }
@@ -92,17 +93,17 @@ public class Department{
 
     // for encapsulation, only copy of list returned
     public Professor[] getProfessorList(){
-        Professor[] tmpList = new Professor[this.Professor_List_PLACEHOLDER.length];
-        for (int i = 0; i < this.Professor_List_PLACEHOLDER.length; i++) {
-            tmpList[i] = new Professor(this.Professor_List_PLACEHOLDER[i]);
+        Professor[] tmpList = new Professor[this.faculty.length];
+        for (int i = 0; i < this.faculty.length; i++) {
+            tmpList[i] = new Professor(this.faculty[i]);
         }
         return tmpList;
     }
 
     public Course[] getCourseList(){
-        Course[] tmpList = new Course[this.Courses_List_PLACEHOLDER.length];
-        for (int i = 0; i < this.Courses_List_PLACEHOLDER.length; i++) {
-            tmpList[i] = new Course(this.Courses_List_PLACEHOLDER[i]);
+        Course[] tmpList = new Course[this.courses.length];
+        for (int i = 0; i < this.courses.length; i++) {
+            tmpList[i] = new Course(this.courses[i]);
         }
         return tmpList;
     }
@@ -114,13 +115,13 @@ public class Department{
         output += 
           "Department of :" + this.getChair() + " || " 
         + "Faculty: \n";
-        for (int i = 0; i < this.Professor_List_PLACEHOLDER.length; i++) {
-            output += this.Professor_List_PLACEHOLDER[i].toString()
+        for (int i = 0; i < this.faculty.length; i++) {
+            output += this.faculty[i].toString()
             + "\n";
         }
         output += "Courses: \n";
-        for (int i = 0; i < this.Courses_List_PLACEHOLDER.length; i++) {
-            output += this.Courses_List_PLACEHOLDER[i].toString()
+        for (int i = 0; i < this.courses.length; i++) {
+            output += this.courses[i].toString()
             + "\n";
         }
 
