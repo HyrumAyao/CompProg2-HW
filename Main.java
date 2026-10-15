@@ -20,10 +20,19 @@ public class Main{
         s[1] = new collegeStudent ("Hermione", 17, 378593859, true, "1234", 3.7, "CSCI", "A");
          s[2] = new collegeStudent ("Ron", 18, 123456789, true, "4321", 3.9, "CSCI", "A");
          s[3] = new collegeStudent ("Jeanie", 16, 940389487, true, "1111", 3.3, "CSCI", "B-");
+        //Student arrays 2
+        collegeStudent[] s2 = new collegeStudent[4];
+        s2[0] = new collegeStudent ("Bill", 20, 957849847, true, "0989", 3.3, "CSCI", "B");
+        s2[1] = new collegeStudent ("Hermione", 17, 378593859, true, "1234", 3.7, "CSCI", "A");
+        s2[2] = new collegeStudent ("Michael", 34, 245654678, true, "3245", 3.8, "CSCI", "A");
+        s2[3] = new collegeStudent ("Jeanie", 16, 940389487, true, "1111", 3.3, "CSCI", "B-");
+        
         
 
         //Coarses
-        
+        Course[] c = new Course[2];
+        c[1] = new Course("Math 136", p[0], s);
+        c[2] = new Course("English 101", p[2], s2);
         
 
         System.out.println(p1);
