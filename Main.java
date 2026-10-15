@@ -33,6 +33,9 @@ public class Main{
         Course[] c = new Course[2];
         c[1] = new Course("Math 136", p[0], s);
         c[2] = new Course("English 101", p[2], s2);
+
+        //Department
+        
         
 
         System.out.println(p1);
