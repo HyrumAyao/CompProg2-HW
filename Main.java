@@ -12,7 +12,7 @@ public class Main{
         p[0] = new Professor ("Professor james",23, "194783948", true, "3412", 3456, 5, "Computers","Science", true ) ;
         p[1] = new Professor ("Professor Hagrid",34, "208495783", true, "422", 45363, 12, "Computers","Hardware", true ) ;
         p[2] = new Professor ("Professor Snape",56, "38472890", true, "4356", 32346, 12, "Computers","Software", true ) ;
-        p[3] = new Professor ("Professor Bob",109, "485674893", false, "4211", 4356, 4, "History","Animals", false ) ;
+       
 
         //Student
         collegeStudent[] s = new collegeStudent[4];
