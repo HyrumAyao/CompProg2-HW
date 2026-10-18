@@ -25,8 +25,7 @@ public class Professor extends Teacher{
         this.tenured = p.tenured;
     }
 
-    
-    Professor(){}
+    //Professor(){}
 
     //Set
     public void setSpecialty(String specialty1){
@@ -56,4 +55,3 @@ public class Professor extends Teacher{
         return s;
     }
 
-}
