@@ -11,6 +11,19 @@ public class Teacher extends Person {
         this.monthly_salary = monthly_salary1;
         this.years_prof = years_prof1;
     }
+    //Copy Constructor
+    public Teacher(Teacher t){
+        if(t == null){
+            System.out.println("Invalid object. Code will stop here");
+            System.exit(0);
+        }
+        super(t.getName(), t.getAge(), t.getSsn(), t.getAlive());
+        this.id = t.id;
+        this.monthly_salary = t.monthly_salary;
+        this.years_prof = t.years_prof;
+    }
+
+    
 //no arg constructor
     Teacher() {
     }
