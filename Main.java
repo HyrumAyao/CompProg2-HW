@@ -1,7 +1,5 @@
 import java.util.Scanner;
-//person
-//teacher
-//professor
+
 
 
 public class Main{
