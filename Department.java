@@ -11,13 +11,13 @@ public class Department{
     // does department need a department name?
 
     /**
-    * Class Invariance: 
-    * FOLLOWING VAR CASES PROHIBITED:
-    * empty chair, null Professor_List_PLACEHOLDER, null Courses_List_PLACEHOLDER
-    * @param chair non-null, non-empty string
-    * @param faculty non-null array
-    * @param courses non-null array
-    */
+     * Class Invariance:
+     * FOLLOWING VAR CASES PROHIBITED:
+     * empty chair, null Professor_List_PLACEHOLDER, null Courses_List_PLACEHOLDER
+     * @param chair non-null, non-empty string
+     * @param faculty non-null array
+     * @param courses non-null array
+     */
 
     //full load const
     // note to self, inconsistent naming between plural and __list naming
@@ -30,19 +30,19 @@ public class Department{
         this.chair = chair;
 
         this.faculty = new Professor[faculty.length];
-            for (int i = 0; i < faculty.length; i++) {
-                // NULL CHECK FOR ARRAY CASE CRASH (should have already checked so no message)
-                if (faculty[i] != null) {
-                    this.faculty[i] = new Professor(faculty[i]);
-                }
+        for (int i = 0; i < faculty.length; i++) {
+            // NULL CHECK FOR ARRAY CASE CRASH (should have already checked so no message)
+            if (faculty[i] != null) {
+                this.faculty[i] = new Professor(faculty[i]);
             }
+        }
 
         this.courses = new Course[courses.length];
-            for (int i = 0; i < courses.length; i++) {
-                if (courses[i] != null) {
-                    this.courses[i] = new Course(courses[i]);
-                }
+        for (int i = 0; i < courses.length; i++) {
+            if (courses[i] != null) {
+                this.courses[i] = new Course(courses[i]);
             }
+        }
     }
 
     // copy const.
@@ -58,7 +58,7 @@ public class Department{
         if (!chair.equals("")){
             this.chair = dept.chair;
         }
-        
+
         // if list not null, create deep copy of dept's list
         if (dept.faculty != null) {
             this.faculty = new Professor[dept.faculty.length];
@@ -113,24 +113,23 @@ public class Department{
     public String toString(){
         String output = "";
 
-        output += 
-        "Department Chair:" + this.getChair().toString() 
-        + "Faculty: \n";
+        output +=
+                "Department Chair:" + this.getChair().toString()
+                        + "Faculty: \n";
         for (int i = 0; i < this.faculty.length; i++) {
             output += this.faculty[i].toString()
-            + "\n";
+                    + "\n";
         }
         output += "Courses: \n";
         for (int i = 0; i < this.courses.length; i++) {
             output += this.courses[i].toString()
-            + "\n";
+                    + "\n";
         }
 
         return output;
     }
 
     public static void main(String[] args) {
-        // Note: Where should main method be contained? 
+        // Note: Where should main method be contained?
     }
 
-}

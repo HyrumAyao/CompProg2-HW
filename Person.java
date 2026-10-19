@@ -48,7 +48,7 @@ public class Person {
     public String getName(){
         return this.name;
     }
-    public String getSssn(){
+    public String getSsn(){
         return this.ssn;
     }
     public boolean getAlive(){
@@ -62,4 +62,3 @@ public class Person {
         str +=  "Name:" + this.name + ", Age:" + this.age + ", SSN:" + this.ssn + ", Alive:" + this.alive;
         return str;
     }
-}

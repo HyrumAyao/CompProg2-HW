@@ -4,14 +4,29 @@ public class Teacher extends Person {
     private int monthly_salary;
     private int years_prof;
 
-//constructor
+    //constructor
     public Teacher(String name, int age, String ssn, boolean alive, String id1, int monthly_salary1, int years_prof1) {
         super(name, age, ssn, alive);
         this.id = id1;
         this.monthly_salary = monthly_salary1;
         this.years_prof = years_prof1;
     }
-//no arg constructor
+
+    //Copy Constructor
+    public Teacher(Teacher t){
+        if(t == null){
+            System.out.println("Invalid object. Code will stop here");
+            System.exit(0);
+        }
+        super(t.getName(), t.getAge(), t.getSsn(), t.getAlive());
+        this.id = t.id;
+        this.monthly_salary = t.monthly_salary;
+        this.years_prof = t.years_prof;
+    }
+
+
+
+    //no arg constructor
     Teacher() {
     }
 
@@ -49,6 +64,5 @@ public class Teacher extends Person {
     }
 
 }
-
 
 
