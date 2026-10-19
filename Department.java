@@ -2,7 +2,7 @@
 // INSERT NAMES HERE DJSFSIJDFGJDS##($($((#((#))))))
 // Homework Assignment #2: Composition & Inheritance
 
-public class Department{
+class Department{
 
     private Professor chair;
     // note must maintain privacy for arrays
@@ -128,8 +128,4 @@ public class Department{
 
         return output;
     }
-
-    public static void main(String[] args) {
-        // Note: Where should main method be contained?
-    }
-
+}
