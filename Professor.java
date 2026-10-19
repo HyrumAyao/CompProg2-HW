@@ -53,4 +53,5 @@ public class Professor extends Teacher{
         s += super.toString() + "\n" + "Specialty: " + this.specialty + ", Research Area: " + this.research_area + ", Tenured: " + this.tenured;
         return s;
     }
+}
 
