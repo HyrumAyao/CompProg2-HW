@@ -60,8 +60,8 @@ public class Person {
     //to string method
     public String toString(){
         String str = "";
-        str +=  "\nPerson Info: \n\nName: " + this.name + "\n Age: " + this.age + "\n SSN: " + this.ssn +
-                "\n Living: " + this.alive;
+        str +=  "\nPerson Info: \n\nName: " + this.name + "\nAge: " + this.age + "\nSSN: " + this.ssn +
+                "\nLiving: " + this.alive;
         return str;
     }
 }
