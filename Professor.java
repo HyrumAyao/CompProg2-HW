@@ -14,12 +14,12 @@ public class Professor extends Teacher{
 
     // NOTE: NEED COPY CONSTRUCTOR HERE, NO-ARG NOT NECESSARY
     //Copy Constructor
-    public Professor(String name, int age, String ssn, boolean alive, String id1, int monthly_salary1, int years_prof1, Professor p){
+    public Professor(Professor p){
         if(p == null){
             System.out.println("Invalid object. Code will stop here");
             System.exit(0);
         }
-        super(name, age, ssn, alive, id1, monthly_salary1, years_prof1);
+        super(p);
         this.specialty = p.specialty;
         this.research_area = p.research_area;
         this.tenured = p.tenured;
