@@ -6,9 +6,9 @@ public class Person {
     private boolean alive;
 
     //Constructors
+    //
     public Person(String name, int age,  String ssn, boolean alive) {
-
-
+        // fully loaded constructor
         this.age = age;
         this.name = name;
         this.ssn = ssn;
@@ -17,8 +17,8 @@ public class Person {
     }
     //copy constuctor
     public Person(Person p){
-        if(p==null|| p.name.equals("")|| p.age<0||p.ssn.equal("")|| p.alive == null){
-            System.out.println("invalid person object! PLease check again");
+        if(p == null || p.name.equals("") || p.age<0 || p.ssn.equals("")){
+            System.out.println("Invalid person object! Please check again");
             System.exit(0);
         }
         this.name = p.name;
