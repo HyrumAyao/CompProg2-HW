@@ -114,8 +114,8 @@ class Department{
         String output = "";
 
         output +=
-                "Department Chair:" + this.getChair().toString()
-                        + "Faculty: \n";
+                "Department Chair: " + this.getChair().getName()
+                        + "\nFaculty: \n";
         for (int i = 0; i < this.faculty.length; i++) {
             output += this.faculty[i].toString()
                     + "\n";
