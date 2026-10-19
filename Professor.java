@@ -12,7 +12,6 @@ public class Professor extends Teacher{
     }
     //no arg Constructor
 
-    // NOTE: NEED COPY CONSTRUCTOR HERE, NO-ARG NOT NECESSARY
     //Copy Constructor
     public Professor(Professor p){
         if(p == null){
