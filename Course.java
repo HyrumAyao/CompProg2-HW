@@ -5,7 +5,7 @@
 class Course{
     private String courseName;
     private Professor instructor;
-    private collegeStudent_PLACEHOLDER[] studentList;
+    private CollegeStudent[] studentList;
 
     /**
     * Class Invariance: 
@@ -16,14 +16,14 @@ class Course{
     * @param courseName non-null array
     */
 
-    public Course(String courseName, Professor instructor, collegeStudent_PLACEHOLDER[] studentList){
+    public Course(String courseName, Professor instructor, CollegeStudent[] studentList){
         this.courseName = courseName;
         this.instructor = instructor;
 
-        // new collegeStudent_PLACEHOLDER array for deep copy
-        this.studentList = new collegeStudent_PLACEHOLDER[studentList.length];
+        // new CollegeStudent array for deep copy
+        this.studentList = new CollegeStudent[studentList.length];
         for (int i = 0; i < studentList.length; i++) {
-            this.studentList[i] = new collegeStudent_PLACEHOLDER(studentList[i]);
+            this.studentList[i] = new CollegeStudent(studentList[i]);
         }
     }
 
@@ -32,9 +32,9 @@ class Course{
             this.courseName = c.courseName;
             this.instructor = c.instructor;
 
-            this.studentList = new collegeStudent_PLACEHOLDER[c.studentList.length];
+            this.studentList = new CollegeStudent[c.studentList.length];
             for (int i = 0; i < c.studentList.length; i++) {
-                this.studentList[i] = new collegeStudent_PLACEHOLDER(c.studentList[i]);
+                this.studentList[i] = new CollegeStudent(c.studentList[i]);
             }
         }
     }
@@ -62,10 +62,10 @@ class Course{
     }
 
     //mutable, return copy
-    public collegeStudent_PLACEHOLDER[] getStudentList(){
-        collegeStudent_PLACEHOLDER[] tempList = new collegeStudent_PLACEHOLDER[this.studentList.length];
+    public CollegeStudent[] getStudentList(){
+        CollegeStudent[] tempList = new CollegeStudent[this.studentList.length];
         for (int i = 0; i < tempList.length; i++) {
-            tempList[i] = new collegeStudent_PLACEHOLDER(this.studentList[i]);
+            tempList[i] = new CollegeStudent(this.studentList[i]);
         }
         return tempList;
     }
@@ -79,10 +79,10 @@ class Course{
     }
 
     // create new array
-    public void setStudentList(collegeStudent_PLACEHOLDER[] studentList){
-        this.studentList = new collegeStudent_PLACEHOLDER[studentList.length];
+    public void setStudentList(CollegeStudent[] studentList){
+        this.studentList = new CollegeStudent[studentList.length];
             for (int i = 0; i < studentList.length; i++) {
-                this.studentList[i] = new collegeStudent_PLACEHOLDER(studentList[i]);
+                this.studentList[i] = new CollegeStudent(studentList[i]);
             }
     }
 
