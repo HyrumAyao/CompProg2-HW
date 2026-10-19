@@ -7,23 +7,19 @@ public class Student extends Person{
 
         this.stu_id = i;
         this.GPA = g;
-
-
     }
-    public Student(String x, int y, String z, boolean w, Student s){
-        super(x, y, z, w);
+    public Student(Student s){
+        // this checks before call s otherwise can crash 
         if(s == null){
             System.out.println("Paradoxical error! Exiting.");
             System.exit(0);
         }
 
+        super(s);
+        
         this.stu_id = s.stu_id;
         this.GPA = s.GPA;
-
-        //no arg
     }
-
-
 
     public void setID(String i1){
         this.stu_id =i1;

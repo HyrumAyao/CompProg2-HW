@@ -78,7 +78,7 @@ class Course{
         this.courseName = courseName;
     }
 
-    // create new array
+    // deep copy, create new array
     public void setStudentList(CollegeStudent[] studentList){
         this.studentList = new CollegeStudent[studentList.length];
             for (int i = 0; i < studentList.length; i++) {
@@ -97,8 +97,8 @@ class Course{
         // -------------NOTE: IF STUDENTS HAVE THEIR OWN TOSTRING, RETURN THAT IN LOOP INSTEAD --------
         for (int i = 0; i < this.studentList.length; i++) {
             output += "Name: " + this.studentList[i].getName() 
-            + "ID: " +  this.studentList[i].getId() 
-            + "GPA: " +  this.studentList[i].getGpa()
+            + "ID: " +  this.studentList[i].getID() 
+            + "GPA: " +  this.studentList[i].getGPA()
             + "Age: " +  this.studentList[i].getAge()
             + "\n";
         }

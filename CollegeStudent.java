@@ -8,17 +8,19 @@ public class CollegeStudent extends Student {
         this.grade = grade;
 
     }
-    public CollegeStudent(String x, int y, String z, boolean w, String i, double d, CollegeStudent s){
-        super(x, y, z, w, i ,d);
+    public CollegeStudent(CollegeStudent s){
+        // this checks before call s otherwise can crash 
         if(s == null){
             System.out.println("Paradoxical error! Exiting.");
             System.exit(0);
         }
 
+        super(s);
+        
         this.major =s.major;
         this.grade = s.grade;
-
     }
+
     public void setMajor(String m1){
         this.major = m1;
     }
