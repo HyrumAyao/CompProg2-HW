@@ -39,12 +39,14 @@ public class Person {
     public void setSsn( String s){
         this.ssn =s;
     }
-    public void setAlive( boolean alive1){
+    public void setAlive(boolean alive1){
         this.alive = alive1;
     }
 
     //Get
-    public int getAge(){return this.age;}
+    public int getAge(){
+        return this.age;
+    }
     public String getName(){
         return this.name;
     }
@@ -55,10 +57,10 @@ public class Person {
         return this.alive;
     }
 
-
     //to string method
     public String toString(){
         String str = "";
         str +=  "Name:" + this.name + ", Age:" + this.age + ", SSN:" + this.ssn + ", Alive:" + this.alive;
         return str;
     }
+}
