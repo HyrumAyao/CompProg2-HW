@@ -94,7 +94,6 @@ class Course{
           "Course Name: " + this.getCourseName() + " || " 
         + "Instructor: " + this.instructor.getName()+ " || " 
         + "List of Students: \n";
-        // -------------NOTE: IF STUDENTS HAVE THEIR OWN TOSTRING, RETURN THAT IN LOOP INSTEAD --------
         for (int i = 0; i < this.studentList.length; i++) {
             output += "Name: " + this.studentList[i].getName() 
             + "ID: " +  this.studentList[i].getID() 
