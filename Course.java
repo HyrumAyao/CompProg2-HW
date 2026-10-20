@@ -95,9 +95,9 @@ class Course{
         + "Instructor: " + this.instructor.getName()+ " || " 
         + "List of Students: \n";
         for (int i = 0; i < this.studentList.length; i++) {
-            output += "Name: " + this.studentList[i].getName() 
-            + "ID: " +  this.studentList[i].getID() 
-            + "GPA: " +  this.studentList[i].getGPA()
+            output += "Name: " + this.studentList[i].getName() + " || " 
+            + "ID: " +  this.studentList[i].getID() + " || " 
+            + "GPA: " +  this.studentList[i].getGPA() + " || " 
             + "Age: " +  this.studentList[i].getAge()
             + "\n";
         }
