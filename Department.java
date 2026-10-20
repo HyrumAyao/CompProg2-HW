@@ -109,6 +109,24 @@ class Department{
         return tmpList;
     }
 
+    public void setChair(Professor chair){
+        this.chair = chair;
+    }
+
+    public void setProfessorList(Professor[] faculty){
+        this.faculty = new Professor[faculty.length];
+            for (int i = 0; i < faculty.length; i++) {
+                this.faculty[i] = new Professor(faculty[i]);
+            }
+    }
+
+    public void setCourseList(Course[] courses){
+        this.courses = new Course[courses.length];
+            for (int i = 0; i < courses.length; i++) {
+                this.courses[i] = new Course(courses[i]);
+            }
+    }
+
     /* toString method */
     public String toString(){
         String output = "";
