@@ -11,7 +11,7 @@ public class Main{
         //Professor [] for 2nd department
         Professor[] p2 = new Professor[3];
         p2[0] = new Professor ("James Sunderland", 23, "194783948", true, "3412", 3456, 5, "English","Writing", true) ;
-        p2[1] = new Professor ("Professor Trump" ,55, "456789089", true, "4567", 89363, 15, "Buisness","Math", true) ;
+        p2[1] = new Professor ("Professor Gump" ,55, "456789089", true, "4567", 89363, 15, "Buisness","Math", true) ;
         p2[2] = new Professor ("Severus Nate", 56, "343423234", true, "5678", 33346, 10, "Computers","Software", true) ;
 
         //Student[] for 1st department
