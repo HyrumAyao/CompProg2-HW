@@ -1,5 +1,5 @@
 // CSCI185
-// INSERT NAMES HERE DJSFSIJDFGJDS##($($((#((#))))))
+// Jaiden Plaza, Hyrum Ayao, Nicholas Tankiang
 // Homework Assignment #2: Composition & Inheritance
 
 class Department{
